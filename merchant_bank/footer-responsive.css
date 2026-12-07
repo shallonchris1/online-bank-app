@@ -1,0 +1,53 @@
+footer.footer-un > .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem 2rem;
+}
+
+footer.footer-un > .container > :first-child {
+    display: flex;
+    flex: 1 1 28rem;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+}
+
+footer.footer-un > .container > :last-child {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 991.98px) {
+    footer.footer-un > .container {
+        flex-direction: column;
+        justify-content: center;
+        gap: 0.75rem;
+        text-align: center;
+    }
+
+    footer.footer-un > .container > :first-child {
+        flex: 0 1 auto;
+        justify-content: center;
+        gap: 0.35rem;
+    }
+
+    footer.footer-un > .container > :last-child {
+        max-width: 100%;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    footer.footer-un > .container > :last-child > .mx-2 {
+        display: none;
+    }
+
+    footer.footer-un .motto-text {
+        display: inline-block !important;
+        margin-left: 0 !important;
+        font-size: 0.8rem;
+    }
+}

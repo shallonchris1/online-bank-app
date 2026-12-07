@@ -1,0 +1,44 @@
+.top-bar > .container > .d-flex {
+    justify-content: center;
+}
+
+.top-bar > .container > .d-flex > div {
+    flex: 1 1 100%;
+    justify-content: center;
+    min-width: 0;
+}
+
+.top-bar > .container > .d-flex > div:first-child {
+    column-gap: 0.75rem;
+    row-gap: 0.35rem;
+}
+
+.top-bar .un-association {
+    white-space: nowrap;
+}
+
+.top-bar .motto-text-top {
+    font-size: clamp(0.72rem, 2.5vw, 1rem) !important;
+    line-height: 1.2;
+    text-align: center;
+}
+
+@media (max-width: 575.98px) {
+    .top-bar {
+        padding-block: 0.45rem !important;
+    }
+
+    .top-bar > .container > .d-flex > div:first-child {
+        column-gap: 0.5rem;
+        row-gap: 0.35rem;
+    }
+
+    .top-bar .un-association {
+        font-size: 0.78rem;
+    }
+
+    .top-bar .sdg-badge {
+        padding: 0.15rem 0.45rem;
+        font-size: 0.62rem;
+    }
+}
